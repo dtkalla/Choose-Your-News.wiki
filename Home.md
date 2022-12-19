@@ -6,4 +6,4 @@ Welcome to the Choose-Your-News wiki!
 
 + [Technologies and Technical Challenges](https://github.com/dtkalla/Choose-Your-News/wiki/Technologies-and-Technical-Challenges)
 
-+ [Group Members and Work Breakdown](Group Members and Work Breakdown)
++ [Group Members and Work Breakdown](https://github.com/dtkalla/Choose-Your-News/wiki/Group-Members-and-Work-Breakdown)
