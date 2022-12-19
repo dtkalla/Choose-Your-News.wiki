@@ -4,6 +4,6 @@ Welcome to the Choose-Your-News wiki!
 
 + [Functionality and MVPs](https://github.com/dtkalla/Choose-Your-News/wiki/Functionalities-and-MVPs)
 
-+ [Technologies and Technical Challenges](Technologies and Technical Challenges)
++ [Technologies and Technical Challenges](https://github.com/dtkalla/Choose-Your-News/wiki/Technologies-and-Technical-Challenges)
 
 + [Group Members and Work Breakdown](Group Members and Work Breakdown)
