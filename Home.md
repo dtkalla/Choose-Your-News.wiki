@@ -1,6 +1,6 @@
 Welcome to the Choose-Your-News wiki!
 
-+ [Background & Overview](Background & Overview)
++ [Background & Overview](https://github.com/dtkalla/Choose-Your-News/wiki/Background-and-Overview)
 
 + [Functionality and MVPs](Functionality and MVPs)
 
