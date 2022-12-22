@@ -1,4 +1,4 @@
-Welcome to the Choose-Your-News wiki!
+Welcome to the Choose-Your-News wiki!  Check out our [live site](https://choose-your-news.onrender.com/index)!
 
 + [Background & Overview](https://github.com/dtkalla/Choose-Your-News/wiki/Background-and-Overview)
 
